@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jane Doe — Computer Science Student</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#hero" class="nav-logo">Jane Doe</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Menu">☰</button>
+  </nav>
+
+  <section id="hero" class="hero">
+    <h1>Hi, I'm Jane Doe</h1>
+    <p class="subtitle">Computer Science Student | Aspiring Developer</p>
+    <p>I build simple, useful things with code. Welcome to my portfolio.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-secondary">Contact Me</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I'm a computer science student passionate about solving real problems with software. I enjoy learning new technologies and building projects from idea to working code.</p>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card" data-category="web">
+        <h3>Task Manager App</h3>
+        <p>A simple to-do list app with local storage.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="project-links">
+          <a href="#" class="link">GitHub →</a>
+          <a href="#" class="link">Live →</a>
+        </div>
+      </article>
+      <article class="project-card" data-category="backend">
+        <h3>Student API</h3>
+        <p>REST API for managing student records.</p>
+        <div class="tags"><span>Node.js</span><span>Express</span></div>
+        <div class="project-links">
+          <a href="#" class="link">GitHub →</a>
+        </div>
+      </article>
+      <article class="project-card" data-category="frontend">
+        <h3>Weather Dashboard</h3>
+        <p>Live weather search with a clean UI.</p>
+        <div class="tags"><span>React</span><span>API</span></div>
+        <div class="project-links">
+          <a href="#" class="link">GitHub →</a>
+          <a href="#" class="link">Live →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <p>Python, JavaScript, C++, SQL</p>
+      </div>
+      <div class="skill-group">
+        <h3>Frameworks</h3>
+        <p>React, Node.js, Express, Flask</p>
+      </div>
+      <div class="skill-group">
+        <h3>Tools</h3>
+        <p>Git, VS Code, Docker, Linux</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <h2>Experience & Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Bachelor of Science in Computer Science</h3>
+        <p>University of Example — Expected Graduation 2027</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Summer Intern — Tech Co.</h3>
+        <p>2025 — Built internal tools with React and Python</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Get In Touch</h2>
+    <p>Have a project in mind or want to collaborate? Reach out.</p>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+    <div class="social-links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="mailto:jane@example.com">Email</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Jane Doe. Built with HTML, CSS & JS.</p>
+    <a href="#hero" class="back-to-top">↑ Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
